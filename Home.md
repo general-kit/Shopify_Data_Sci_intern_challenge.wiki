@@ -3,7 +3,7 @@ Welcome to the Shopify_Data_Sci_intern_challenge wiki!
 #README
 
 # Shopify_Data_Science_intern_Challenge
-Repository for intern interview code
+Repository for intern challenge code
 The contents of this repository, are intended to be used only for reference to answer the questions posted on the 2021 Shipify Data Science Challenge, in the link below:
 
 Question 1:
